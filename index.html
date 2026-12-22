@@ -1,134 +1,69 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eli's Projects - Home</title>
-    <meta name="description" content="University course project site displaying Eli's personal projects.">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <link rel="stylesheet" type="text/css" href="style.css">
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M81FKWM7MR"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    
-      gtag('config', 'G-M81FKWM7MR');
-    </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eli Smith - IT, networking and cloud portfolio</title>
+<meta name="description" content="Homelab portfolio of Eli Smith, ASU Computer Information Systems graduate looking for systems, networking, security and cloud roles.">
+<meta property="og:title" content="Eli Smith - IT, networking and cloud portfolio">
+<meta property="og:description" content="Homelab portfolio of Eli Smith, ASU Computer Information Systems graduate looking for systems, networking, security and cloud roles.">
+<meta property="og:type" content="website">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-M81FKWM7MR"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-M81FKWM7MR');</script>
+<script src="site.js" defer></script>
 </head>
-
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="images/eli_logo.webp" width="32" height="32" alt="">Eli Smith</a>
+<nav aria-label="Main"><a href="proxmox.html">Proxmox</a><a href="nextcloud.html">Nextcloud</a><a href="amp.html">AMP</a><a href="nginx.html">Nginx</a><a href="contact.html">Contact</a></nav>
+</div></header>
+<main id="main" class="wrap">
 
-    <div class="header">
-        <a href="index.html">
-            <img src="images/eli_logo.png" alt="Eli's logo">
-            <h1>Eli's Projects</h1>
-        </a>
-    </div>
+<section class="intro">
+<h1>I build and run my own servers.</h1>
+<p class="lead">I'm Eli Smith. I graduated from ASU in December 2026 with a degree in Computer Information Systems, and I'm looking for internships, full-time or part-time work in systems administration, networking and security, or cloud and DevOps.</p>
+<p class="actions"><a class="button" href="mailto:jawamencad@gmail.com">Email me</a> <a class="button quiet" href="https://github.com/jawamencad" target="_blank" rel="noopener">View my GitHub</a></p>
+</section>
+<figure class="map" aria-labelledby="mapcap">
+<div class="entry"><div class="node"><strong>Internet</strong><span>Visitors and players</span></div><div class="node"><strong>Cloudflare</strong><span>DNS for my domain</span></div><a class="node" href="nginx.html"><strong>Oracle Cloud</strong><span>Public IP and VCN firewall</span></a></div>
+<p class="tunnel">Persistent tunnel into my home network. No ports forwarded on my router.</p>
+<div class="rack">
+<p class="rackname"><a href="proxmox.html">Proxmox host at home</a></p>
+<div class="lane web"><p>Web traffic</p><a class="node" href="nginx.html"><strong>Nginx Proxy Manager</strong><span>TLS and subdomain routing</span></a><a class="node" href="nextcloud.html"><strong>Nextcloud, Jellyfin, Open WebUI</strong><span>Files, media, local AI</span></a></div>
+<div class="lane game"><p>Game traffic</p><a class="node" href="amp.html"><strong>AMP</strong><span>Game server panel</span></a><a class="node" href="amp.html"><strong>Minecraft and more</strong><span>Isolated instances</span></a></div>
+</div>
+<figcaption id="mapcap">How a request reaches my homelab. Select a box to read about it.</figcaption>
+</figure>
+<section>
+<h2>Projects</h2>
+<ul class="projects">
+<li><a class="thumb" href="proxmox.html" tabindex="-1" aria-hidden="true"><img src="images/proxmox_hero.webp" width="1800" height="861" alt="" loading="lazy"></a>
+<div><h3><a href="proxmox.html">Proxmox virtualization host</a></h3><p>The foundation of my self-hosted stack: one machine running isolated virtual machines and LXC containers.</p><p class="tags">Virtualization, Linux, containers, backups</p></div></li>
+<li><a class="thumb" href="nextcloud.html" tabindex="-1" aria-hidden="true"><img src="images/nextcloud_why.webp" width="1800" height="1068" alt="" loading="lazy"></a>
+<div><h3><a href="nextcloud.html">Nextcloud private cloud</a></h3><p>My own files, photos and notes, synced across my devices and shared with friends through accounts I manage.</p><p class="tags">Docker, storage, users and permissions</p></div></li>
+<li><a class="thumb" href="amp.html" tabindex="-1" aria-hidden="true"><img src="images/amp_console.webp" width="1800" height="1066" alt="" loading="lazy"></a>
+<div><h3><a href="amp.html">AMP game server panel</a></h3><p>Game servers managed from a browser, with resource limits, scheduled backups and restarts.</p><p class="tags">Ubuntu Server, scheduling, access control</p></div></li>
+<li><a class="thumb" href="nginx.html" tabindex="-1" aria-hidden="true"><img src="images/nginx_hosts.webp" width="902" height="537" alt="" loading="lazy"></a>
+<div><h3><a href="nginx.html">Reverse proxy and cloud edge</a></h3><p>Secure subdomains for my services through Oracle Cloud and Nginx Proxy Manager, with no ports forwarded at home.</p><p class="tags">Networking, DNS, TLS, firewall rules</p></div></li>
+</ul>
+</section>
+<section>
+<h2>Hardware</h2>
+<div class="scroll"><table><thead><tr><th scope="col">Component</th><th scope="col">Specification</th><th scope="col">Purpose</th></tr></thead><tbody><tr><th scope="row">CPU</th><td>Intel Core i7-14700F</td><td>Enough clock speed and cores to handle all of the containers and VMs</td></tr><tr><th scope="row">RAM</th><td>64 GB DDR5 6000 MHz</td><td>A large, fast memory pool for all Proxmox guests</td></tr><tr><th scope="row">Storage</th><td>2 TB Samsung 990 EVO Plus NVMe SSD<br>12 TB Western Digital HDD</td><td>Fast I/O for Proxmox and VMs, plus bulk storage for media and everything else</td></tr><tr><th scope="row">GPU</th><td>NVIDIA RTX 3090</td><td>Passthrough for media transcoding and running LLMs</td></tr><tr><th scope="row">Power supply</th><td>850 W 80+ Gold</td><td>Stable and efficient power</td></tr><tr><th scope="row">Network</th><td>1 GbE Ethernet (onboard)</td><td>Fast, stable connection that matches my gigabit network</td></tr><tr><th scope="row">Router</th><td>ASUS GT-AXE11000</td><td>Quality Wi-Fi 6E router that can also run custom firmware</td></tr></tbody></table></div>
+</section>
+<p class="note">This site started as my final project for CIS 300 at ASU and has grown into my portfolio.</p>
 
-    <div class="wrapper">
-
-        <div class="sidebar">
-            <ul>
-                <li class="nav-label">Projects</li>
-                <li><a href="proxmox.html">Proxmox</a></li>
-                <li><a href="nextcloud.html">Nextcloud</a></li>
-                <li><a href="amp.html">AMP</a></li>
-                <li><a href="nginx.html">Nginx</a></li>
-            </ul>
-        </div>
-
-        <div class="content">
-            <h1>Hi, I'm Eli</h1>
-            <p>
-                I'm a Computer Information Systems major at ASU. This site is where I show my personal projects I have done, what they did, and what I learned from doing each one.
-            </p>
-
-            <h2>What's on this site?</h2>
-            <p>
-                I have my own dedicated hardware for setting up virtual machines, self-hosted cloud services, reverse proxies, and more.
-                 Each project page has pictures, an explanation of why I did it, what it does, and what I learned.
-                 This site is the result of my final project for my CIS 300 course at ASU. The purpose
-                 of this is to demonstrate the HTML and CSS skills I've learned from this class. A brief list of some requirements for this site:
-            </p>
-                 <ul>
-                    <li>1 Home page</li>
-                    <li>3-5 Content pages</li>
-                    <li>1 Table having at least 3 columns, 1 header row, and 3 data rows</li>
-                    <li>1 Video (specifically using the &lt;video&gt; tag)</li>
-                    <li>1 Email link</li>
-                    <li>1 External link</li>
-                    <li>1 Form with at least 4 fields</li>
-                 </ul>
-            <p>
-                <h2>Overview of projects here</h2>
-                    <div class="project-grid">
-                        <div class="project-card">
-                          <h3>Proxmox</h3>
-                          <p>A virtualization host on my own hardware for running VMs and LXC containers.
-                             The foundation that the rest of my self-hosted stack runs on.</p>
-                          <a href="proxmox.html">Learn more &rarr;</a>
-                        </div>
-
-                        <div class="project-card">
-                          <h3>Nextcloud</h3>
-                          <p>Self-hosted cloud storage and collaboration - my own files, phots, and
-                             notes, fully under my control and synced across all my devices.</p>
-                          <a href="nextcloud.html">Learn more &rarr;</a>
-                        </div>
-
-                        <div class="project-card">
-                          <h3>AMP</h3>
-                          <p>A self-hosted game server control panel from CubeCoders. I set it up on my
-                                own hardware to install and manage game servers through a
-                                clean web interface, with graphical settings, file management, and scheduling
-                                - no need to stand up Docker or a separate database first.</p>
-                          <a href="amp.html">Learn more &rarr;</a>
-                        </div>
-
-                        <div class="project-card">
-                          <h3>Nginx</h3>
-                          <p>A reverse proxy that fronts my other services and handles TLS so I can
-                             reach everything over secure, friendly domain names without opening any ports
-                              on my home network.</p>
-                          <a href="nginx.html">Learn more &rarr;</a>
-                        </div>
-                    </div>
-            <h2>What does my hardware look like?</h2>
-            <table class="hardware-table">
-              <thead>
-                <tr>
-                  <th>Component</th>
-                  <th>Specification</th>
-                  <th>Purpose</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><td>CPU</td>            <td>Intel Core i7-14700f</td>                                                   <td>Enough clock speed and cores to handle all of the containers and VMs</td>               </tr>
-                <tr><td>RAM</td>            <td>64 GB DDR5 6000 MHz</td>                                                    <td>Sizeable and fast memory pool for all Proxmox guests</td>                               </tr>
-                <tr><td>Storage</td>        <td>2 TB Samsung 990 EVO Plus NVMe SSD <br><br> 12 TB Western Digital HDD</td>  <td>Fast I/O for Proxmox and VMs with bulk storage for media and miscellaneous storage</td> </tr>
-                <tr><td>GPU</td>            <td>NVIDIA RTX 3090</td>                                                        <td>Passthrough for media transcoding and running LLMs</td>                                 </tr>
-                <tr><td>Power Supply</td>   <td>850W 80+ Gold</td>                                                          <td>Stable and efficient power for the hardware</td>                                        </tr>
-                <tr><td>Network</td>        <td>1 GbE Ethernet (onboard)</td>                                               <td>Fast and stable network connection, my whole network only supports gigabit</td>         </tr>
-                <tr><td>Router</td>         <td>ASUS GT-AXE11000</td>                                                       <td>Quality WiFi 6e router that can also run custom firmware</td>                           </tr>
-              </tbody>
-            </table>
-        </div>
-
-    </div>
-
-    <div class="footer">
-            Email me!: <a href="mailto:esmit131@asu.edu">esmit131@asu.edu</a>
-            &nbsp;|&nbsp;
-            <a href="contact.html">Inquiries?</a>
-            &nbsp;|&nbsp;
-            Eli Smith &copy; 2026
-    </div>
-
+</main>
+<footer><div class="wrap">
+<p>Eli Smith &copy; 2026</p>
+<p><a href="mailto:jawamencad@gmail.com">jawamencad@gmail.com</a> <a href="https://github.com/jawamencad" target="_blank" rel="noopener">GitHub</a> <a href="contact.html">Contact</a></p>
+</div></footer>
 </body>
 </html>
